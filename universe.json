@@ -37,11 +37,6 @@
    "market": "United States (NYSE & Nasdaq)"
   },
   {
-   "ticker": "AES",
-   "name": "AES Corporation",
-   "market": "United States (NYSE & Nasdaq)"
-  },
-  {
    "ticker": "AFL",
    "name": "Aflac",
    "market": "United States (NYSE & Nasdaq)"
@@ -309,11 +304,6 @@
   {
    "ticker": "BBY",
    "name": "Best Buy",
-   "market": "United States (NYSE & Nasdaq)"
-  },
-  {
-   "ticker": "TECH",
-   "name": "Bio-Techne",
    "market": "United States (NYSE & Nasdaq)"
   },
   {
@@ -1972,6 +1962,11 @@
    "market": "United States (NYSE & Nasdaq)"
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "market": "United States (NYSE & Nasdaq)"
+  },
+  {
    "ticker": "ROK",
    "name": "Rockwell Automation",
    "market": "United States (NYSE & Nasdaq)"
@@ -2039,6 +2034,11 @@
   {
    "ticker": "NOW",
    "name": "ServiceNow",
+   "market": "United States (NYSE & Nasdaq)"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
    "market": "United States (NYSE & Nasdaq)"
   },
   {
