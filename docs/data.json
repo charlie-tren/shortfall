@@ -459,7 +459,7 @@
     "debt_to_assets": 0.019790615290229373
    },
    "short_interest": 0.0391,
-   "ret_1y": null,
+   "ret_1y": 0.3281,
    "flags": {
     "accruals": {
      "value": -0.007691597698673968,
@@ -717,7 +717,7 @@
     "debt_to_assets": 0.28250098578751565
    },
    "short_interest": 0.0231,
-   "ret_1y": null,
+   "ret_1y": -0.2485,
    "flags": {
     "accruals": {
      "value": -0.03436691083328744,
@@ -891,7 +891,7 @@
     "debt_to_assets": 0.23528074906821006
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1898,
    "flags": {
     "accruals": {
      "value": -0.01315534036017312,
@@ -1067,7 +1067,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0532,
-   "ret_1y": null,
+   "ret_1y": 0.1617,
    "flags": {
     "accruals": {
      "value": -0.0942578210286641,
@@ -1761,7 +1761,7 @@
     "debt_to_assets": 0.43570190641247836
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.0641,
    "flags": {
     "accruals": {
      "value": 0.02003478417997425,
@@ -2110,7 +2110,7 @@
     "debt_to_assets": 0.19832464965864174
    },
    "short_interest": 0.063,
-   "ret_1y": null,
+   "ret_1y": -0.0026,
    "flags": {
     "accruals": {
      "value": -0.0008066026185777868,
@@ -2419,7 +2419,7 @@
     "debt_to_assets": 0.42457552899963275
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0593,
    "flags": {
     "accruals": {
      "value": 0.020236397921170032,
@@ -2733,7 +2733,7 @@
     "debt_to_assets": 0.8662749912311469
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.219,
    "flags": {
     "accruals": {
      "value": 0.04476570733082986,
@@ -2962,7 +2962,7 @@
     "debt_to_assets": 0.18381769299705544
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0892,
    "flags": {
     "accruals": {
      "value": 0.11272937165254977,
@@ -3029,7 +3029,7 @@
     "debt_to_assets": 0.09423040425128108
    },
    "short_interest": 0.0286,
-   "ret_1y": null,
+   "ret_1y": -0.4989,
    "flags": {
     "accruals": {
      "value": -0.04278858297549886,
@@ -3186,7 +3186,7 @@
     "debt_to_assets": 0.16960875400020647
    },
    "short_interest": 0.053,
-   "ret_1y": null,
+   "ret_1y": 0.2193,
    "flags": {
     "accruals": {
      "value": -0.044610020537803885,
@@ -3419,7 +3419,7 @@
     "debt_to_assets": 0.5158865517023561
    },
    "short_interest": 0.0667,
-   "ret_1y": null,
+   "ret_1y": 0.1983,
    "flags": {
     "accruals": {
      "value": -0.03667371930499455,
@@ -3499,7 +3499,7 @@
     "debt_to_assets": 0.1437081417970835
    },
    "short_interest": 0.029,
-   "ret_1y": null,
+   "ret_1y": 0.3603,
    "flags": {
     "accruals": {
      "value": -0.01591092924775182,
@@ -3647,7 +3647,7 @@
     "debt_to_assets": 0.3280978318261741
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.3258,
    "flags": {
     "accruals": {
      "value": -0.002238454421569136,
@@ -3873,7 +3873,7 @@
     "debt_to_assets": 0.2518549731227754
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1742,
    "flags": {
     "accruals": {
      "value": -0.028575102991962704,
@@ -3940,7 +3940,7 @@
     "debt_to_assets": 0.343866490795435
    },
    "short_interest": 0.031,
-   "ret_1y": null,
+   "ret_1y": 0.322,
    "flags": {
     "accruals": {
      "value": 0.003912830824411717,
@@ -4108,7 +4108,7 @@
     "debt_to_assets": 0.23367384647872452
    },
    "short_interest": 0.0406,
-   "ret_1y": null,
+   "ret_1y": 0.8761,
    "flags": {
     "accruals": {
      "value": -0.03917998562579144,
@@ -4188,7 +4188,7 @@
     "debt_to_assets": 0.37553780686627075
    },
    "short_interest": 0.0123,
-   "ret_1y": null,
+   "ret_1y": -0.2208,
    "flags": {
     "accruals": {
      "value": null,
@@ -4494,7 +4494,7 @@
     "debt_to_assets": 0.32532384656355834
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0253,
    "flags": {
     "accruals": {
      "value": -0.04965904008603145,
@@ -5323,7 +5323,7 @@
     "debt_to_assets": 0.0
    },
    "short_interest": 0.0468,
-   "ret_1y": null,
+   "ret_1y": -0.4936,
    "flags": {
     "accruals": {
      "value": 0.007617685467321684,
@@ -5401,7 +5401,7 @@
     "debt_to_assets": 0.2601509353741497
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1976,
    "flags": {
     "accruals": {
      "value": 0.0064553187997483516,
@@ -5997,7 +5997,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0217,
-   "ret_1y": null,
+   "ret_1y": 0.4479,
    "flags": {
     "accruals": {
      "value": 0.002960406311111473,
@@ -6077,7 +6077,7 @@
     "debt_to_assets": 0.24032692427203436
    },
    "short_interest": 0.1061,
-   "ret_1y": null,
+   "ret_1y": 0.0481,
    "flags": {
     "accruals": {
      "value": -0.04831711003308557,
@@ -6237,7 +6237,7 @@
     "debt_to_assets": 0.07785855562089057
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0704,
    "flags": {
     "accruals": {
      "value": 0.03054212267752609,
@@ -6451,7 +6451,7 @@
     "debt_to_assets": 0.1712870586570438
    },
    "short_interest": 0.0333,
-   "ret_1y": null,
+   "ret_1y": 0.2376,
    "flags": {
     "accruals": {
      "value": -0.006463089238067003,
@@ -6677,7 +6677,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.1245,
-   "ret_1y": null,
+   "ret_1y": -0.4707,
    "flags": {
     "accruals": {
      "value": -0.0029008654090728943,
@@ -6902,7 +6902,7 @@
     "debt_to_assets": 0.4700223607212522
    },
    "short_interest": 0.0145,
-   "ret_1y": null,
+   "ret_1y": 0.0352,
    "flags": {
     "accruals": {
      "value": -0.021519377379307602,
@@ -7143,7 +7143,7 @@
     "debt_to_assets": 0.0813131710377445
    },
    "short_interest": 0.0,
-   "ret_1y": null,
+   "ret_1y": -0.0934,
    "flags": {
     "accruals": {
      "value": 0.019781408545741105,
@@ -7378,7 +7378,7 @@
     "debt_to_assets": 0.4210021577559338
    },
    "short_interest": 0.0,
-   "ret_1y": null,
+   "ret_1y": 0.1121,
    "flags": {
     "accruals": {
      "value": -0.028049098333188537,
@@ -8058,7 +8058,7 @@
     "debt_to_assets": 0.13249985279974877
    },
    "short_interest": 0.0237,
-   "ret_1y": null,
+   "ret_1y": 0.2645,
    "flags": {
     "accruals": {
      "value": -0.02011137564522584,
@@ -8292,7 +8292,7 @@
     "debt_to_assets": 0.21278439869989166
    },
    "short_interest": 0.1079,
-   "ret_1y": null,
+   "ret_1y": 0.3092,
    "flags": {
     "accruals": {
      "value": -0.029031255825514198,
@@ -8373,7 +8373,7 @@
     "debt_to_assets": 0.21374947541849945
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.0121,
    "flags": {
     "accruals": {
      "value": -0.04442138359909237,
@@ -8599,7 +8599,7 @@
     "debt_to_assets": 0.22682400390929544
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0106,
    "flags": {
     "accruals": {
      "value": 0.015648355083895192,
@@ -9211,7 +9211,7 @@
     "debt_to_assets": 0.6104873228627264
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.3236,
    "flags": {
     "accruals": {
      "value": -0.0097821888930014,
@@ -9438,7 +9438,7 @@
     "debt_to_assets": 0.17096555235026054
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.2083,
    "flags": {
     "accruals": {
      "value": -0.09769007024477055,
@@ -9504,7 +9504,7 @@
     "debt_to_assets": 0.05561070153537624
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.4447,
    "flags": {
     "accruals": {
      "value": -0.012527646384579372,
@@ -9571,7 +9571,7 @@
     "debt_to_assets": 0.2543583409765539
    },
    "short_interest": 0.0318,
-   "ret_1y": null,
+   "ret_1y": 0.3674,
    "flags": {
     "accruals": {
      "value": -0.016835521643700165,
@@ -9652,7 +9652,7 @@
     "debt_to_assets": 0.02436994339183705
    },
    "short_interest": 0.0432,
-   "ret_1y": null,
+   "ret_1y": 0.1135,
    "flags": {
     "accruals": {
      "value": -0.0035711280590620853,
@@ -10582,7 +10582,7 @@
     "debt_to_assets": 0.208514442200455
    },
    "short_interest": 0.032,
-   "ret_1y": null,
+   "ret_1y": 0.3806,
    "flags": {
     "accruals": {
      "value": -0.04885343479262786,
@@ -10807,7 +10807,7 @@
     "debt_to_assets": 0.19004383218534754
    },
    "short_interest": 0.0223,
-   "ret_1y": null,
+   "ret_1y": -0.0818,
    "flags": {
     "accruals": {
      "value": -0.09572229283437168,
@@ -10888,7 +10888,7 @@
     "debt_to_assets": 0.8062519343856391
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.172,
    "flags": {
     "accruals": {
      "value": -0.08718337120255827,
@@ -11337,7 +11337,7 @@
     "debt_to_assets": 0.2485987795355294
    },
    "short_interest": 0.0594,
-   "ret_1y": null,
+   "ret_1y": 0.1067,
    "flags": {
     "accruals": {
      "value": -0.030474103990642026,
@@ -12093,7 +12093,7 @@
     "debt_to_assets": 0.019790615290229373
    },
    "short_interest": 0.0391,
-   "ret_1y": null,
+   "ret_1y": 0.3281,
    "flags": {
     "accruals": {
      "value": -0.007691597698673968,
@@ -12179,7 +12179,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0523,
-   "ret_1y": null,
+   "ret_1y": 0.0674,
    "flags": {
     "accruals": {
      "value": -0.042355644303239674,
@@ -12259,7 +12259,7 @@
     "debt_to_assets": 0.11885697812962658
    },
    "short_interest": 0.0004,
-   "ret_1y": null,
+   "ret_1y": 0.0799,
    "flags": {
     "accruals": {
      "value": 0.03270882071923239,
@@ -12561,7 +12561,7 @@
     "debt_to_assets": 0.2385569531795947
    },
    "short_interest": 0.0498,
-   "ret_1y": null,
+   "ret_1y": -0.3173,
    "flags": {
     "accruals": {
      "value": -0.024182707111368124,
@@ -12788,7 +12788,7 @@
     "debt_to_assets": 0.15068890210787797
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1565,
    "flags": {
     "accruals": {
      "value": 0.012378775271669895,
@@ -12855,7 +12855,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0,
-   "ret_1y": null,
+   "ret_1y": 0.1342,
    "flags": {
     "accruals": {
      "value": -0.0005836591488936376,
@@ -13175,7 +13175,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0958,
-   "ret_1y": null,
+   "ret_1y": -0.2513,
    "flags": {
     "accruals": {
      "value": 0.03570803465099211,
@@ -13406,7 +13406,7 @@
     "debt_to_assets": 0.27081342570473005
    },
    "short_interest": 0.0478,
-   "ret_1y": null,
+   "ret_1y": -0.5937,
    "flags": {
     "accruals": {
      "value": null,
@@ -13482,7 +13482,7 @@
     "debt_to_assets": 0.021589714537842433
    },
    "short_interest": 0.0355,
-   "ret_1y": null,
+   "ret_1y": 0.1534,
    "flags": {
     "accruals": {
      "value": -0.029374861070723172,
@@ -13643,7 +13643,7 @@
     "debt_to_assets": 0.051102992834059294
    },
    "short_interest": 0.0388,
-   "ret_1y": null,
+   "ret_1y": 0.072,
    "flags": {
     "accruals": {
      "value": -0.000721036965003617,
@@ -14025,7 +14025,7 @@
     "debt_to_assets": 0.0751067659619525
    },
    "short_interest": 0.0164,
-   "ret_1y": null,
+   "ret_1y": 0.0853,
    "flags": {
     "accruals": {
      "value": 0.010537469257613905,
@@ -14180,7 +14180,7 @@
     "debt_to_assets": 0.3633486254845478
    },
    "short_interest": 0.0083,
-   "ret_1y": null,
+   "ret_1y": 0.4407,
    "flags": {
     "accruals": {
      "value": 0.040033265164155216,
@@ -14328,7 +14328,7 @@
     "debt_to_assets": 0.20042202725056846
    },
    "short_interest": 0.0114,
-   "ret_1y": null,
+   "ret_1y": 0.2019,
    "flags": {
     "accruals": {
      "value": -0.022968197879858657,
@@ -16759,7 +16759,7 @@
     "debt_to_assets": 0.214096898170854
    },
    "short_interest": 0.0766,
-   "ret_1y": null,
+   "ret_1y": -0.1219,
    "flags": {
     "accruals": {
      "value": -0.02747418816735801,
@@ -17068,7 +17068,7 @@
     "debt_to_assets": 0.28752174775491146
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.2162,
    "flags": {
     "accruals": {
      "value": -0.0600392515777292,
@@ -17590,7 +17590,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0269,
-   "ret_1y": null,
+   "ret_1y": 0.3133,
    "flags": {
     "accruals": {
      "value": -0.030155369705918773,
@@ -17894,7 +17894,7 @@
     "debt_to_assets": 0.26631096134044746
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1482,
    "flags": {
     "accruals": {
      "value": -0.015021656990139158,
@@ -18042,7 +18042,7 @@
     "debt_to_assets": 0.22986896068820648
    },
    "short_interest": 0.0669,
-   "ret_1y": null,
+   "ret_1y": -0.0158,
    "flags": {
     "accruals": {
      "value": -0.016637606873516377,
@@ -18343,7 +18343,7 @@
     "debt_to_assets": 0.09295222830684297
    },
    "short_interest": 0.0323,
-   "ret_1y": null,
+   "ret_1y": -0.2997,
    "flags": {
     "accruals": {
      "value": -0.07005431323263626,
@@ -18501,7 +18501,7 @@
     "debt_to_assets": 0.2362159579550884
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1217,
    "flags": {
     "accruals": {
      "value": -0.04318660333937228,
@@ -18649,7 +18649,7 @@
     "debt_to_assets": 0.13594424598391375
    },
    "short_interest": 0.0111,
-   "ret_1y": null,
+   "ret_1y": 0.1487,
    "flags": {
     "accruals": {
      "value": -0.009749742142120406,
@@ -18796,7 +18796,7 @@
     "debt_to_assets": 1.448334756618275
    },
    "short_interest": 0.0539,
-   "ret_1y": null,
+   "ret_1y": 0.196,
    "flags": {
     "accruals": {
      "value": -0.06043956043956044,
@@ -19461,7 +19461,7 @@
     "debt_to_assets": 0.15323121357470731
    },
    "short_interest": 0.0212,
-   "ret_1y": null,
+   "ret_1y": 0.1784,
    "flags": {
     "accruals": {
      "value": -0.060275184709994246,
@@ -19620,7 +19620,7 @@
     "debt_to_assets": 0.01699564463749333
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1693,
    "flags": {
     "accruals": {
      "value": -0.13612793915205812,
@@ -19844,7 +19844,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0,
-   "ret_1y": null,
+   "ret_1y": 0.0451,
    "flags": {
     "accruals": {
      "value": -0.023210974827107468,
@@ -20085,7 +20085,7 @@
     "debt_to_assets": 0.21537286337268782
    },
    "short_interest": 0.0615,
-   "ret_1y": null,
+   "ret_1y": -0.0269,
    "flags": {
     "accruals": {
      "value": -0.06323451013957002,
@@ -20692,7 +20692,7 @@
     "debt_to_assets": 0.0008351488743645606
    },
    "short_interest": 0.0297,
-   "ret_1y": null,
+   "ret_1y": 0.4908,
    "flags": {
     "accruals": {
      "value": -0.022746733181936638,
@@ -20846,7 +20846,7 @@
     "debt_to_assets": 0.12162940688802394
    },
    "short_interest": 0.0189,
-   "ret_1y": null,
+   "ret_1y": 0.1164,
    "flags": {
     "accruals": {
      "value": -0.0721258462559419,
@@ -21149,7 +21149,7 @@
     "debt_to_assets": 0.20232610986014418
    },
    "short_interest": 0.0126,
-   "ret_1y": null,
+   "ret_1y": 0.337,
    "flags": {
     "accruals": {
      "value": -0.03180676410424903,
@@ -21308,7 +21308,7 @@
     "debt_to_assets": 0.24427399265725272
    },
    "short_interest": 0.0245,
-   "ret_1y": null,
+   "ret_1y": -0.1398,
    "flags": {
     "accruals": {
      "value": -0.06481649843707767,
@@ -21456,7 +21456,7 @@
     "debt_to_assets": 0.3355622413834824
    },
    "short_interest": 0.0251,
-   "ret_1y": null,
+   "ret_1y": 0.9037,
    "flags": {
     "accruals": {
      "value": null,
@@ -21532,7 +21532,7 @@
     "debt_to_assets": 0.44181933038534427
    },
    "short_interest": 0.022,
-   "ret_1y": null,
+   "ret_1y": 0.0292,
    "flags": {
     "accruals": {
      "value": -0.028211265358225626,
@@ -21690,7 +21690,7 @@
     "debt_to_assets": 0.006882425235559197
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.12,
    "flags": {
     "accruals": {
      "value": -0.06652823582101706,
@@ -21757,7 +21757,7 @@
     "debt_to_assets": 0.3790225319218179
    },
    "short_interest": 0.0273,
-   "ret_1y": null,
+   "ret_1y": 0.2128,
    "flags": {
     "accruals": {
      "value": -0.028831797353652884,
@@ -21999,7 +21999,7 @@
     "debt_to_assets": 0.5206938349257815
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1383,
    "flags": {
     "accruals": {
      "value": -0.07916077248529607,
@@ -22146,7 +22146,7 @@
     "debt_to_assets": 0.36452563950803935
    },
    "short_interest": 0.0535,
-   "ret_1y": null,
+   "ret_1y": 0.1607,
    "flags": {
     "accruals": {
      "value": -0.023646604585062073,
@@ -22526,7 +22526,7 @@
     "debt_to_assets": 0.17023720915180737
    },
    "short_interest": 0.0237,
-   "ret_1y": null,
+   "ret_1y": -0.3101,
    "flags": {
     "accruals": {
      "value": -0.0008138279992215558,
@@ -22606,7 +22606,7 @@
     "debt_to_assets": 0.2717072822125348
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0966,
    "flags": {
     "accruals": {
      "value": -0.040162435378655874,
@@ -22673,7 +22673,7 @@
     "debt_to_assets": 0.056997035732446945
    },
    "short_interest": 0.0253,
-   "ret_1y": null,
+   "ret_1y": 0.0614,
    "flags": {
     "accruals": {
      "value": -0.0013516194633202718,
@@ -22904,7 +22904,7 @@
     "debt_to_assets": 0.35898426270533057
    },
    "short_interest": 0.0332,
-   "ret_1y": null,
+   "ret_1y": -0.0621,
    "flags": {
     "accruals": {
      "value": 0.005765947219416245,
@@ -22980,7 +22980,7 @@
     "debt_to_assets": 0.19492041991195394
    },
    "short_interest": 0.0257,
-   "ret_1y": null,
+   "ret_1y": 0.1279,
    "flags": {
     "accruals": {
      "value": -0.005942913076156684,
@@ -23748,7 +23748,7 @@
     "debt_to_assets": 0.7125751290392405
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.3917,
    "flags": {
     "accruals": {
      "value": 0.05487772866228991,
@@ -23896,7 +23896,7 @@
     "debt_to_assets": 0.36431161022194714
    },
    "short_interest": 0.0269,
-   "ret_1y": null,
+   "ret_1y": 0.1619,
    "flags": {
     "accruals": {
      "value": -0.0334690388897636,
@@ -23974,7 +23974,7 @@
     "debt_to_assets": 0.2368166781304248
    },
    "short_interest": 0.032,
-   "ret_1y": null,
+   "ret_1y": -0.0572,
    "flags": {
     "accruals": {
      "value": -0.07317907322123786,
@@ -24585,7 +24585,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.1408,
-   "ret_1y": null,
+   "ret_1y": -0.1632,
    "flags": {
     "accruals": {
      "value": -0.10616477243584395,
@@ -24660,7 +24660,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0326,
-   "ret_1y": null,
+   "ret_1y": -0.0149,
    "flags": {
     "accruals": {
      "value": -0.003496217303352393,
@@ -25571,7 +25571,7 @@
     "debt_to_assets": 0.2512890365859368
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.0705,
    "flags": {
     "accruals": {
      "value": -0.04746215335376963,
@@ -25719,7 +25719,7 @@
     "debt_to_assets": 0.15479810209955475
    },
    "short_interest": 0.0805,
-   "ret_1y": null,
+   "ret_1y": -0.3679,
    "flags": {
     "accruals": {
      "value": -0.05080418199468543,
@@ -26102,7 +26102,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0267,
-   "ret_1y": null,
+   "ret_1y": 0.1752,
    "flags": {
     "accruals": {
      "value": -0.06205232286414832,
@@ -26181,7 +26181,7 @@
     "debt_to_assets": 0.2705520652319209
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0807,
    "flags": {
     "accruals": {
      "value": -0.06333311658755446,
@@ -26555,7 +26555,7 @@
     "debt_to_assets": 0.24097742244243003
    },
    "short_interest": 0.0878,
-   "ret_1y": null,
+   "ret_1y": 0.7459,
    "flags": {
     "accruals": {
      "value": -0.16747866813813894,
@@ -27019,7 +27019,7 @@
     "debt_to_assets": 0.21419987503884733
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.5763,
    "flags": {
     "accruals": {
      "value": -0.0333458259570209,
@@ -27245,7 +27245,7 @@
     "debt_to_assets": 0.06748464958712683
    },
    "short_interest": 0.0001,
-   "ret_1y": null,
+   "ret_1y": 0.2769,
    "flags": {
     "accruals": {
      "value": -0.0026588200332296223,
@@ -27468,7 +27468,7 @@
     "debt_to_assets": 0.07650173695947687
    },
    "short_interest": 0.0261,
-   "ret_1y": null,
+   "ret_1y": -0.1381,
    "flags": {
     "accruals": {
      "value": -0.0012624145191644771,
@@ -27694,7 +27694,7 @@
     "debt_to_assets": 0.1968151777575205
    },
    "short_interest": 0.0256,
-   "ret_1y": null,
+   "ret_1y": 0.6929,
    "flags": {
     "accruals": {
      "value": -0.043160882915242456,
@@ -27775,7 +27775,7 @@
     "debt_to_assets": 0.028778173212398336
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.428,
    "flags": {
     "accruals": {
      "value": -0.06979567509512935,
@@ -27928,7 +27928,7 @@
     "debt_to_assets": 0.3658813726232861
    },
    "short_interest": 0.1368,
-   "ret_1y": null,
+   "ret_1y": -0.1687,
    "flags": {
     "accruals": {
      "value": 0.034217200830066866,
@@ -28086,7 +28086,7 @@
     "debt_to_assets": 0.18309859154929578
    },
    "short_interest": 0.019,
-   "ret_1y": null,
+   "ret_1y": 0.031,
    "flags": {
     "accruals": {
      "value": -0.013274825945332159,
@@ -28540,7 +28540,7 @@
     "debt_to_assets": 0.4597790826592112
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.2531,
    "flags": {
     "accruals": {
      "value": -0.09792560748487406,
@@ -28767,7 +28767,7 @@
     "debt_to_assets": 0.36334941337621346
    },
    "short_interest": 0.0247,
-   "ret_1y": null,
+   "ret_1y": 0.9806,
    "flags": {
     "accruals": {
      "value": -0.051666635956588235,
@@ -29295,7 +29295,7 @@
     "debt_to_assets": 0.2069185707543241
    },
    "short_interest": 0.0417,
-   "ret_1y": null,
+   "ret_1y": 0.1778,
    "flags": {
     "accruals": {
      "value": -0.03635669380463391,
@@ -29443,7 +29443,7 @@
     "debt_to_assets": 0.28250098578751565
    },
    "short_interest": 0.0231,
-   "ret_1y": null,
+   "ret_1y": -0.2485,
    "flags": {
     "accruals": {
      "value": -0.03436691083328744,
@@ -29609,7 +29609,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0246,
-   "ret_1y": null,
+   "ret_1y": 1.3299,
    "flags": {
     "accruals": {
      "value": -0.11243460256429795,
@@ -29832,7 +29832,7 @@
     "debt_to_assets": 0.14103158470335103
    },
    "short_interest": 0.0894,
-   "ret_1y": null,
+   "ret_1y": 0.0562,
    "flags": {
     "accruals": {
      "value": -0.007946483864836196,
@@ -29990,7 +29990,7 @@
     "debt_to_assets": 0.24091093485528836
    },
    "short_interest": 0.0281,
-   "ret_1y": null,
+   "ret_1y": 0.2557,
    "flags": {
     "accruals": {
      "value": -0.02947479711967082,
@@ -30138,7 +30138,7 @@
     "debt_to_assets": 0.46366550895004005
    },
    "short_interest": 0.0222,
-   "ret_1y": null,
+   "ret_1y": 0.1797,
    "flags": {
     "accruals": {
      "value": -0.04552891297081435,
@@ -30218,7 +30218,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.088,
-   "ret_1y": null,
+   "ret_1y": 0.668,
    "flags": {
     "accruals": {
      "value": -0.03537499034525372,
@@ -30528,7 +30528,7 @@
     "debt_to_assets": 0.3735967310823681
    },
    "short_interest": 0.0954,
-   "ret_1y": null,
+   "ret_1y": -0.2278,
    "flags": {
     "accruals": {
      "value": -0.06827497418307046,
@@ -30846,7 +30846,7 @@
     "debt_to_assets": 0.15110027204970944
    },
    "short_interest": 0.0605,
-   "ret_1y": null,
+   "ret_1y": -0.2085,
    "flags": {
     "accruals": {
      "value": -0.03417943391326928,
@@ -31388,7 +31388,7 @@
     "debt_to_assets": 0.34639911147716923
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1677,
    "flags": {
     "accruals": {
      "value": -0.03282711097267162,
@@ -31612,7 +31612,7 @@
     "debt_to_assets": 0.34104338831607556
    },
    "short_interest": 0.0289,
-   "ret_1y": null,
+   "ret_1y": 0.0613,
    "flags": {
     "accruals": {
      "value": -0.05064564380653327,
@@ -32072,7 +32072,7 @@
     "debt_to_assets": 0.6716458035789297
    },
    "short_interest": 0.019,
-   "ret_1y": null,
+   "ret_1y": -0.0585,
    "flags": {
     "accruals": {
      "value": -0.03466524843718667,
@@ -32307,7 +32307,7 @@
     "debt_to_assets": 0.23528074906821006
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1898,
    "flags": {
     "accruals": {
      "value": -0.01315534036017312,
@@ -32395,7 +32395,7 @@
     "debt_to_assets": 0.38811709103524195
    },
    "short_interest": 0.0368,
-   "ret_1y": null,
+   "ret_1y": 0.1834,
    "flags": {
     "accruals": {
      "value": null,
@@ -32470,7 +32470,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0754,
-   "ret_1y": null,
+   "ret_1y": -0.0873,
    "flags": {
     "accruals": {
      "value": -0.04495109877135706,
@@ -32706,7 +32706,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.025,
-   "ret_1y": null,
+   "ret_1y": -0.0217,
    "flags": {
     "accruals": {
      "value": -0.06685004588854634,
@@ -34949,7 +34949,7 @@
     "debt_to_assets": 0.4040459980077424
    },
    "short_interest": 0.057,
-   "ret_1y": null,
+   "ret_1y": 0.219,
    "flags": {
     "accruals": {
      "value": -0.025072349757887306,
@@ -35029,7 +35029,7 @@
     "debt_to_assets": 0.17450843414118875
    },
    "short_interest": 0.0484,
-   "ret_1y": null,
+   "ret_1y": -0.1335,
    "flags": {
     "accruals": {
      "value": -0.0756330965944714,
@@ -35186,7 +35186,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0203,
-   "ret_1y": null,
+   "ret_1y": -0.2603,
    "flags": {
     "accruals": {
      "value": -0.008902629719477882,
@@ -35347,7 +35347,7 @@
     "debt_to_assets": 0.3058382889246641
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0545,
    "flags": {
     "accruals": {
      "value": 0.0042408460781975426,
@@ -35639,7 +35639,7 @@
     "debt_to_assets": 0.06686361443065689
    },
    "short_interest": 0.0177,
-   "ret_1y": null,
+   "ret_1y": 0.1905,
    "flags": {
     "accruals": {
      "value": -0.020953387230057078,
@@ -35798,7 +35798,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0308,
-   "ret_1y": null,
+   "ret_1y": 0.2701,
    "flags": {
     "accruals": {
      "value": -0.022827004840953208,
@@ -36104,7 +36104,7 @@
     "debt_to_assets": 0.07626397612365807
    },
    "short_interest": 0.0117,
-   "ret_1y": null,
+   "ret_1y": 0.4351,
    "flags": {
     "accruals": {
      "value": -0.051251308929531114,
@@ -36259,7 +36259,7 @@
     "debt_to_assets": 0.07531694027447279
    },
    "short_interest": 0.0006,
-   "ret_1y": null,
+   "ret_1y": 0.1756,
    "flags": {
     "accruals": {
      "value": -0.007852846841067771,
@@ -36404,7 +36404,7 @@
     "debt_to_assets": 0.14246050907084223
    },
    "short_interest": 0.0301,
-   "ret_1y": null,
+   "ret_1y": 1.0594,
    "flags": {
     "accruals": {
      "value": -0.05888378156453429,
@@ -37084,7 +37084,7 @@
     "debt_to_assets": 0.484258754227119
    },
    "short_interest": 0.0162,
-   "ret_1y": null,
+   "ret_1y": 0.1821,
    "flags": {
     "accruals": {
      "value": -0.07378155350545341,
@@ -37164,7 +37164,7 @@
     "debt_to_assets": 0.10775112964893986
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.5861,
    "flags": {
     "accruals": {
      "value": -0.057402291492515516,
@@ -37391,7 +37391,7 @@
     "debt_to_assets": 0.391730519011132
    },
    "short_interest": 0.0303,
-   "ret_1y": null,
+   "ret_1y": 0.5491,
    "flags": {
     "accruals": {
      "value": -0.06140325848146774,
@@ -37472,7 +37472,7 @@
     "debt_to_assets": 0.317032120798336
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1185,
    "flags": {
     "accruals": {
      "value": -0.17361900198507768,
@@ -38540,7 +38540,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0223,
-   "ret_1y": null,
+   "ret_1y": 0.038,
    "flags": {
     "accruals": {
      "value": -0.0034391133705615846,
@@ -38764,7 +38764,7 @@
     "debt_to_assets": 0.3829252052970334
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.0211,
    "flags": {
     "accruals": {
      "value": -0.1033538400476285,
@@ -39057,7 +39057,7 @@
     "debt_to_assets": 0.43107530390114535
    },
    "short_interest": 0.0513,
-   "ret_1y": null,
+   "ret_1y": 0.1098,
    "flags": {
     "accruals": {
      "value": -0.04236120555591691,
@@ -39660,7 +39660,7 @@
     "debt_to_assets": 0.452425352873096
    },
    "short_interest": 0.0509,
-   "ret_1y": null,
+   "ret_1y": 0.3413,
    "flags": {
     "accruals": {
      "value": -0.09017582273624718,
@@ -39820,7 +39820,7 @@
     "debt_to_assets": 0.06338862559241706
    },
    "short_interest": 0.0,
-   "ret_1y": null,
+   "ret_1y": 0.1295,
    "flags": {
     "accruals": {
      "value": -0.009323594732543418,
@@ -40123,7 +40123,7 @@
     "debt_to_assets": 0.32290542970154623
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1714,
    "flags": {
     "accruals": {
      "value": -0.06217774172991136,
@@ -40190,7 +40190,7 @@
     "debt_to_assets": 0.028992361410915306
    },
    "short_interest": 0.0391,
-   "ret_1y": null,
+   "ret_1y": -0.1265,
    "flags": {
     "accruals": {
      "value": -0.009181683364248894,
@@ -40348,7 +40348,7 @@
     "debt_to_assets": 0.320606000028558
    },
    "short_interest": 0.0213,
-   "ret_1y": null,
+   "ret_1y": -0.0307,
    "flags": {
     "accruals": {
      "value": -0.044984435449138827,
@@ -40429,7 +40429,7 @@
     "debt_to_assets": 0.0976320024522952
    },
    "short_interest": 0.0886,
-   "ret_1y": null,
+   "ret_1y": 0.6319,
    "flags": {
     "accruals": {
      "value": -0.057094685212859715,
@@ -40664,7 +40664,7 @@
     "debt_to_assets": 0.11750425740063046
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.2631,
    "flags": {
     "accruals": {
      "value": null,
@@ -41037,7 +41037,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.038,
-   "ret_1y": null,
+   "ret_1y": -0.0639,
    "flags": {
     "accruals": {
      "value": -0.053074876516284515,
@@ -41259,7 +41259,7 @@
     "debt_to_assets": 0.36345251485508484
    },
    "short_interest": 0.0309,
-   "ret_1y": null,
+   "ret_1y": 0.0789,
    "flags": {
     "accruals": {
      "value": -0.022480660703595858,
@@ -41340,7 +41340,7 @@
     "debt_to_assets": 0.5488919421811381
    },
    "short_interest": 0.0586,
-   "ret_1y": null,
+   "ret_1y": 0.1123,
    "flags": {
     "accruals": {
      "value": -0.04884682601614825,
@@ -41416,7 +41416,7 @@
     "debt_to_assets": 0.42306317699455653
    },
    "short_interest": 0.0234,
-   "ret_1y": null,
+   "ret_1y": 0.256,
    "flags": {
     "accruals": {
      "value": -0.03969338559189761,
@@ -41495,7 +41495,7 @@
     "debt_to_assets": 0.046980484266192814
    },
    "short_interest": 0.0265,
-   "ret_1y": null,
+   "ret_1y": 0.2751,
    "flags": {
     "accruals": {
      "value": -0.011564105822325582,
@@ -41652,7 +41652,7 @@
     "debt_to_assets": 0.30474941247198994
    },
    "short_interest": 0.0168,
-   "ret_1y": null,
+   "ret_1y": -0.0397,
    "flags": {
     "accruals": {
      "value": -0.08078999216347585,
@@ -41892,7 +41892,7 @@
     "debt_to_assets": 0.32384235867562267
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1045,
    "flags": {
     "accruals": {
      "value": -0.16676249144421698,
@@ -42333,7 +42333,7 @@
     "debt_to_assets": 0.1827662358907247
    },
    "short_interest": 0.1087,
-   "ret_1y": null,
+   "ret_1y": -0.0301,
    "flags": {
     "accruals": {
      "value": -0.1101195559350982,
@@ -42479,7 +42479,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0147,
-   "ret_1y": null,
+   "ret_1y": 0.2301,
    "flags": {
     "accruals": {
      "value": -0.0012201105661932311,
@@ -42841,7 +42841,7 @@
     "debt_to_assets": 0.7355431024204125
    },
    "short_interest": 0.0306,
-   "ret_1y": null,
+   "ret_1y": 0.3742,
    "flags": {
     "accruals": {
      "value": -0.040365209034118214,
@@ -43537,7 +43537,7 @@
     "debt_to_assets": 0.36695758689327823
    },
    "short_interest": 0.0865,
-   "ret_1y": null,
+   "ret_1y": 0.0811,
    "flags": {
     "accruals": {
      "value": -0.06537085809227376,
@@ -44316,7 +44316,7 @@
     "debt_to_assets": 0.19316342757426927
    },
    "short_interest": 0.0382,
-   "ret_1y": null,
+   "ret_1y": 0.171,
    "flags": {
     "accruals": {
      "value": -0.10424210883911211,
@@ -44393,7 +44393,7 @@
     "debt_to_assets": 0.18225269821754522
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0733,
    "flags": {
     "accruals": {
      "value": -0.13502625888654138,
@@ -44607,7 +44607,7 @@
     "debt_to_assets": 0.1878146869755223
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.3059,
    "flags": {
     "accruals": {
      "value": -0.12774181080297614,
@@ -45604,7 +45604,7 @@
     "debt_to_assets": 0.3154793118086249
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.4355,
    "flags": {
     "accruals": {
      "value": -0.1753665822900276,
@@ -45751,7 +45751,7 @@
     "debt_to_assets": 0.04521227303740364
    },
    "short_interest": 0.0,
-   "ret_1y": null,
+   "ret_1y": -0.0197,
    "flags": {
     "accruals": {
      "value": -0.019163131233017248,
@@ -45896,7 +45896,7 @@
     "debt_to_assets": 0.2557473834868951
    },
    "short_interest": 0.0292,
-   "ret_1y": null,
+   "ret_1y": 0.1773,
    "flags": {
     "accruals": {
      "value": -0.03465757212646327,
@@ -46349,7 +46349,7 @@
     "debt_to_assets": 0.4836929399677088
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.4249,
    "flags": {
     "accruals": {
      "value": -0.11223377618051669,
@@ -46496,7 +46496,7 @@
     "debt_to_assets": 0.29940205358561833
    },
    "short_interest": 0.0702,
-   "ret_1y": null,
+   "ret_1y": 0.8384,
    "flags": {
     "accruals": {
      "value": -0.12029432819002102,
@@ -46734,7 +46734,7 @@
     "debt_to_assets": 0.23947078821906623
    },
    "short_interest": 0.0393,
-   "ret_1y": null,
+   "ret_1y": 0.215,
    "flags": {
     "accruals": {
      "value": -0.028340549790993676,
@@ -47041,7 +47041,7 @@
     "debt_to_assets": 0.09684448049864622
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.0819,
    "flags": {
     "accruals": {
      "value": -0.005077310749527043,
@@ -47412,7 +47412,7 @@
     "debt_to_assets": 0.3840876621942059
    },
    "short_interest": 0.0778,
-   "ret_1y": null,
+   "ret_1y": 0.2282,
    "flags": {
     "accruals": {
      "value": -0.035922972160904475,
@@ -47559,7 +47559,7 @@
     "debt_to_assets": 0.4823892364384266
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.167,
    "flags": {
     "accruals": {
      "value": -0.09729312341812878,
@@ -48093,7 +48093,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0291,
-   "ret_1y": null,
+   "ret_1y": 0.5949,
    "flags": {
     "accruals": {
      "value": -0.042204590544394203,
@@ -48173,7 +48173,7 @@
     "debt_to_assets": 0.3855320636030054
    },
    "short_interest": 0.0479,
-   "ret_1y": null,
+   "ret_1y": 0.1432,
    "flags": {
     "accruals": {
      "value": null,
@@ -48250,7 +48250,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0968,
-   "ret_1y": null,
+   "ret_1y": 0.0072,
    "flags": {
     "accruals": {
      "value": -0.04078157042774013,
@@ -48470,7 +48470,7 @@
     "debt_to_assets": 0.05080844831394065
    },
    "short_interest": 0.0001,
-   "ret_1y": null,
+   "ret_1y": 0.0543,
    "flags": {
     "accruals": {
      "value": -0.024990116564637666,
@@ -48628,7 +48628,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0186,
-   "ret_1y": null,
+   "ret_1y": 0.3898,
    "flags": {
     "accruals": {
      "value": -0.06808816100816208,
@@ -48940,7 +48940,7 @@
     "debt_to_assets": 0.06724021357513212
    },
    "short_interest": 0.0223,
-   "ret_1y": null,
+   "ret_1y": 0.9059,
    "flags": {
     "accruals": {
      "value": -0.17924909221436425,
@@ -49177,7 +49177,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0532,
-   "ret_1y": null,
+   "ret_1y": 0.1617,
    "flags": {
     "accruals": {
      "value": -0.0942578210286641,
@@ -49410,7 +49410,7 @@
     "debt_to_assets": 0.4207593386405389
    },
    "short_interest": 0.0286,
-   "ret_1y": null,
+   "ret_1y": 0.3278,
    "flags": {
     "accruals": {
      "value": -0.127625401531999,
@@ -50177,7 +50177,7 @@
     "debt_to_assets": 0.10468394121248134
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.2916,
    "flags": {
     "accruals": {
      "value": -0.14218492217506895,
@@ -50482,7 +50482,7 @@
     "debt_to_assets": 0.06843821717598744
    },
    "short_interest": 0.0212,
-   "ret_1y": null,
+   "ret_1y": 0.2779,
    "flags": {
     "accruals": {
      "value": -0.06705255609056449,
@@ -51261,7 +51261,7 @@
     "debt_to_assets": 0.19051079774164387
    },
    "short_interest": 0.0019,
-   "ret_1y": null,
+   "ret_1y": -0.3287,
    "flags": {
     "accruals": {
      "value": -0.1087134738020353,
@@ -51341,7 +51341,7 @@
     "debt_to_assets": 0.40926554134139864
    },
    "short_interest": 0.0274,
-   "ret_1y": null,
+   "ret_1y": 0.1864,
    "flags": {
     "accruals": {
      "value": -0.03853653302065803,
@@ -51487,7 +51487,7 @@
     "debt_to_assets": 0.18057803983306353
    },
    "short_interest": 0.0677,
-   "ret_1y": null,
+   "ret_1y": 0.248,
    "flags": {
     "accruals": {
      "value": null,
@@ -51721,7 +51721,7 @@
     "debt_to_assets": 0.15506216887150334
    },
    "short_interest": 0.0298,
-   "ret_1y": null,
+   "ret_1y": 0.5295,
    "flags": {
     "accruals": {
      "value": -0.07635248970423063,
@@ -51801,7 +51801,7 @@
     "debt_to_assets": 0.3243416896008875
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.0267,
    "flags": {
     "accruals": {
      "value": -0.11392741319578832,
@@ -51868,7 +51868,7 @@
     "debt_to_assets": 0.483908501971869
    },
    "short_interest": 0.0444,
-   "ret_1y": null,
+   "ret_1y": -0.436,
    "flags": {
     "accruals": {
      "value": -0.09705238128280509,
@@ -52323,7 +52323,7 @@
     "debt_to_assets": 0.5944730049348251
    },
    "short_interest": 0.0803,
-   "ret_1y": null,
+   "ret_1y": 0.7468,
    "flags": {
     "accruals": {
      "value": null,
@@ -52536,7 +52536,7 @@
     "debt_to_assets": null
    },
    "short_interest": 0.0412,
-   "ret_1y": null,
+   "ret_1y": -0.1792,
    "flags": {
     "accruals": {
      "value": null,
@@ -52605,7 +52605,7 @@
     "debt_to_assets": 0.00022618037885213457
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.1811,
    "flags": {
     "accruals": {
      "value": null,
@@ -53511,7 +53511,7 @@
     "debt_to_assets": 0.3434509340165999
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.1012,
    "flags": {
     "accruals": {
      "value": null,
@@ -53830,7 +53830,7 @@
     "debt_to_assets": 0.23685997122037525
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.6568,
    "flags": {
     "accruals": {
      "value": -0.048369243093877794,
@@ -54021,7 +54021,7 @@
     "debt_to_assets": 0.007785949981956535
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": 0.4225,
    "flags": {
     "accruals": {
      "value": -0.08117424497267689,
@@ -54338,7 +54338,7 @@
     "debt_to_assets": null
    },
    "short_interest": null,
-   "ret_1y": null,
+   "ret_1y": -0.0078,
    "flags": {
     "accruals": {
      "value": null,
